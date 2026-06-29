@@ -1,0 +1,14 @@
+{
+  "name": "cv-website-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "echo 'Run \"npm run dev\" in backend/ and frontend/ directories separately'",
+    "dev:all": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.1"
+  }
+}
